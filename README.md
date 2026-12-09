@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Stock Ledger API
 
 API REST para registrar e consultar operações de compra e venda de ativos. Permite filtrar operações por período e tipo de transação, além de consultar um resumo dos montantes negociados.
@@ -62,3 +63,7 @@ Retorna os totais de compras e vendas no intervalo informado. Usa os mesmos par�
 Exemplo: `GET /v1/operacoes/resumo?dataInicio=2026-01-01&dataFim=2026-01-31`
 
 As consultas aceitam as datas inicial e final inclusivamente; `dataInicio` não pode ser posterior a `dataFim`.
+=======
+# personal-stock-ledger-api
+Projeto API Rest para gerenciamento de operações de compra e venda 
+>>>>>>> origin/main
